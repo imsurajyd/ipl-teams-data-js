@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body {
+  height: 100%;
+  width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: crimson;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+h1 {
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+h1 #shortName{
+    font-size: 25px;
+    color: red;
+}
+
+p{
+    font-size: 30px;
+}
+button{
+    color: white;
+    background-color: black;
+    margin-top: 5px;
+    font-size: 15px;
+    padding: 8px 30px;
+    border: none;
+    border-radius: 5px;
+}
+button:active{
+    scale: 0.95;
+}
